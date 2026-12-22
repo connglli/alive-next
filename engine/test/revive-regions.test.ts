@@ -1,10 +1,10 @@
-// Tests the simple searcher's diff on canonical programs, as a session stores them.
+// Tests revive's diff on canonical programs, as a session stores them.
 import { describe, expect, test } from "bun:test";
 import { Llops } from "../core/drivers/llops.ts";
 import { countdown } from "../examples/countdown.ts";
 import { peel } from "../examples/peel.ts";
-import { distance, dominates, diff as match, regions } from "../simple/regions.ts";
-import { pairs } from "./simple-pairs.ts";
+import { distance, dominates, diff as match, regions } from "../revive/regions.ts";
+import { pairs } from "./revive-pairs.ts";
 import { toolchain } from "./toolchain-under-test.ts";
 
 const llops = new Llops(toolchain.path("llops"));

@@ -9,9 +9,9 @@ import type { Llrwt } from "../core/drivers/llrwt.ts";
 import { Session } from "../core/session.ts";
 import type { Interpreter } from "../core/state/counterexamples.ts";
 import { bounded } from "../examples/bounded.ts";
-import { cutBounded, outermost, peelBounded } from "../simple/bounded.ts";
-import { headers } from "../simple/regions.ts";
-import { bodies } from "../simple/windows.ts";
+import { cutBounded, outermost, peelBounded } from "../revive/bounded.ts";
+import { headers } from "../revive/regions.ts";
+import { bodies } from "../revive/windows.ts";
 import { toolchain } from "./toolchain-under-test.ts";
 
 const llops = new Llops(toolchain.path("llops"));

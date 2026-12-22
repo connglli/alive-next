@@ -13,13 +13,14 @@ One rule draws the boundary: does it need LLVM?
 
 ```
 alive-next/
-  docs/                 system specifications: design.md, implementation.md, llops.md, agent.md
+  docs/                 system specifications: design.md, implementation.md, llops.md, agent.md, revive.md
   llops/                stateless C++ LLVM toolbox (CMake)
     src/                IR validation, outlining, inlining, edits, and test harness synthesis
     test/               llops integration tests (llops_test.py), and tests against alive2 (trust_test.py)
   engine/               interactive validation framework (TypeScript on Bun)
     core/               session lifecycle, state (goals, store, steps, strengthen), and toolchain drivers
     agent/              Pi agent harness, interactive TUI, and proof tactic tools
+    revive/             proof searcher without a model
     cert/               certificate package and manifest assembly
     examples/           worked proof scenarios and validation benchmarks
     test/               engine unit and integration tests

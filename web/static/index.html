@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Check LLVM IR refinement with alive-simple, locally in your browser.">
+  <meta name="description" content="Check LLVM IR refinement with revive, locally in your browser.">
   <title>alive-next</title>
   <link rel="icon"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%2327313e'/%3E%3Ctext x='8' y='24' font-family='monospace' font-size='26' fill='white'%3Ea%3C/text%3E%3C/svg%3E">
@@ -50,7 +50,7 @@
       aria-valuemin="25" aria-valuemax="75" aria-valuenow="50" tabindex="0"></div>
     <section class="pane output-pane" aria-labelledby="output-heading">
       <header class="pane-heading">
-        <h2 id="output-heading">alive-simple</h2><span class="language">WebAssembly</span>
+        <h2 id="output-heading">revive</h2><span class="language">WebAssembly</span>
       </header>
       <div class="run-toolbar">
         <button id="run" class="primary" title="Run (Ctrl or Command + Enter)">▶ Run</button>
@@ -75,7 +75,7 @@
       <section id="view-result" class="view">
         <pre id="output">; Does @tgt refine @src?
 ;
-; alive-simple searches for a proof using alive2,
+; revive searches for a proof using alive2,
 ; local rewrites, and decomposition into smaller goals.
 ;
 ; The first run downloads about 29 MB of checker assets.

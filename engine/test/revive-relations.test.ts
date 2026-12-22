@@ -4,7 +4,7 @@ import { Llops } from "../core/drivers/llops.ts";
 import { copiedphi } from "../examples/copiedphi.ts";
 import { countdown } from "../examples/countdown.ts";
 import { offset } from "../examples/offset.ts";
-import { relationsAt } from "../simple/relations.ts";
+import { relationsAt } from "../revive/relations.ts";
 import { toolchain } from "./toolchain-under-test.ts";
 
 const llops = new Llops(toolchain.path("llops"));

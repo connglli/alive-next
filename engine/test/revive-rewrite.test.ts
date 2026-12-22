@@ -3,10 +3,10 @@ import { describe, expect, test } from "bun:test";
 import { Llops } from "../core/drivers/llops.ts";
 import { bounded } from "../examples/bounded.ts";
 import { strchr } from "../examples/strchr.ts";
-import { distance } from "../simple/regions.ts";
-import { stagesToward } from "../simple/rewrite.ts";
-import { sameBody } from "../simple/windows.ts";
-import { pairs } from "./simple-pairs.ts";
+import { distance } from "../revive/regions.ts";
+import { stagesToward } from "../revive/rewrite.ts";
+import { sameBody } from "../revive/windows.ts";
+import { pairs } from "./revive-pairs.ts";
 import { toolchain } from "./toolchain-under-test.ts";
 
 const llops = new Llops(toolchain.path("llops"));

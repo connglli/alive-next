@@ -41,7 +41,7 @@ A flawed proposal wastes search budget, but can never compromise soundness or yi
 * **External Checkers:** Pinned revisions of `alive-tv` (SMT refinement checker), `llubi` (UB-aware interpreter), and `llrwt` (verified rewriter built from VeIR), compiled from source against the toolchain's LLVM.
 * **Verification Kernel (`kernel/`):** The kernel independently replays and validates certificate packages.
 * **Visualization Scripts (`scripts/visualize.py`):** The script renders an interactive, self-contained HTML page of the execution trajectory.
-* **Web interface (`web/`):** A non-intrusive static frontend that calls alive-simple as a standalone tool. Keep browser adapters, WebAssembly build settings and port patches under `web/`. Web-only work must preserve native CLI behavior and leave `engine/`, `llops/` and `kernel/` unchanged. [web/README.md](./web/README.md) covers usage; [web/DEVELOPERS.md](./web/DEVELOPERS.md) covers implementation and development.
+* **Web interface (`web/`):** A non-intrusive static frontend that calls revive as a standalone tool. Keep browser adapters, WebAssembly build settings and port patches under `web/`. Web-only work must preserve native CLI behavior and leave `engine/`, `llops/` and `kernel/` unchanged. [web/README.md](./web/README.md) covers usage; [web/DEVELOPERS.md](./web/DEVELOPERS.md) covers implementation and development.
 
 ### Common Workflows
 
@@ -50,12 +50,12 @@ A flawed proposal wastes search budget, but can never compromise soundness or yi
 make install-deps                         # Build pinned LLVM, alive2, llubi, llrwt, and llops
 make deps-status                          # Inspect toolchain and host dependency status
 
-# Running the Agent
+# Running the agent
 cd engine && bun run agent a.ll b.ll      # Run interactive Pi agent on an IR pair
 cd engine && bun run agent --pause a.ll b.ll # Open agent paused to configure model/settings
 
-# Running the Simple Searcher
-cd engine && bun run simple a.ll b.ll     # Search for a proof without a model
+# Running revive
+cd engine && bun run revive a.ll b.ll     # Search for a proof without a model
 
 # Scenarios and Verification
 make examples                             # Run the worked tutorial scenarios into sessions/

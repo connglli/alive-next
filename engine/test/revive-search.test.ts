@@ -1,4 +1,4 @@
-// Tests the simple searcher end to end: first with stand-in checkers, then with
+// Tests revive end to end: first with stand-in checkers, then with
 // alive-tv on the small pairs.
 import { afterEach, beforeEach, describe, expect, test } from "bun:test";
 import { spawnSync } from "node:child_process";
@@ -21,10 +21,10 @@ import { nestedinvariant } from "../examples/nestedinvariant.ts";
 import { specialize } from "../examples/specialize.ts";
 import { unroll } from "../examples/unroll.ts";
 import { unswitch } from "../examples/unswitch.ts";
-import { DEFAULT_LIMITS, type Limits } from "../simple/limits.ts";
-import { refuteFrom } from "../simple/refute.ts";
-import { search } from "../simple/search.ts";
-import { JOINED, PAPER, pairs, SLOTTED } from "./simple-pairs.ts";
+import { DEFAULT_LIMITS, type Limits } from "../revive/limits.ts";
+import { refuteFrom } from "../revive/refute.ts";
+import { search } from "../revive/search.ts";
+import { JOINED, PAPER, pairs, SLOTTED } from "./revive-pairs.ts";
 import { toolchain } from "./toolchain-under-test.ts";
 
 const llops = new Llops(toolchain.path("llops"));
@@ -1177,14 +1177,14 @@ declare void @llvm.lifetime.end.p0(ptr captures(none))
     });
 });
 
-describe.skipIf(!solving)("bun run simple", () => {
+describe.skipIf(!solving)("bun run revive", () => {
   test("ends the whole run when its time is up, and leaves no check running", async () => {
     // varA's root check alone takes its whole budget, so the time runs out in it.
     const [src, tgt, run] = [join(dir, "src.ll"), join(dir, "tgt.ll"), join(dir, "run")];
     writeFileSync(src, pairs.varA?.src ?? "");
     writeFileSync(tgt, pairs.varA?.tgt ?? "");
     const started = Date.now();
-    const child = Bun.spawn(["bun", "run", "simple/main.ts", "--seconds", "3", src, tgt, run], {
+    const child = Bun.spawn(["bun", "run", "revive/main.ts", "--seconds", "3", src, tgt, run], {
       cwd: join(import.meta.dir, ".."),
       env: { ...process.env, TMPDIR: dir },
       stdout: "pipe",
@@ -1203,7 +1203,7 @@ describe.skipIf(!solving)("bun run simple", () => {
     writeFileSync(src, SQRT.src);
     writeFileSync(tgt, SQRT.tgt);
     const started = Date.now();
-    const argv = ["simple/main.ts", "--seconds", "120", "--no-stages", src, tgt, run];
+    const argv = ["revive/main.ts", "--seconds", "120", "--no-stages", src, tgt, run];
     const child = Bun.spawn(["bun", "run", ...argv], {
       cwd: join(import.meta.dir, ".."),
       env: { ...process.env, TMPDIR: dir },

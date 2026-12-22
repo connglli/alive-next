@@ -528,7 +528,7 @@ define i32 @tgt() { ret i32 0 }
       assert.ok((await page.locator(`#${id} .hljs-keyword`).count()) > 0);
     await page.locator("#close-inspector").click();
   }
-  console.log("Browser alive-simple loop decomposition: passed");
+  console.log("Browser revive loop decomposition: passed");
 
   const loopDetails = await details("verified");
   assert.ok((await loopDetails.locator(".goal-card").count()) > 1);

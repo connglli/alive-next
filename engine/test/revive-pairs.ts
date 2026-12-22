@@ -1,4 +1,4 @@
-// Small pairs for the simple searcher. Those in `pairs` resist a whole-function
+// Small pairs for revive. Those in `pairs` resist a whole-function
 // check within 300 seconds. `e4` is not a refinement: when %p0 is poison and %p2
 // is 0, the src returns 0 and the tgt returns poison.
 

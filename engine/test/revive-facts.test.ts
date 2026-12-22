@@ -1,4 +1,4 @@
-// Tests the facts the simple searcher asks for: what the analyses know, kept
+// Tests the facts revive asks for: what the analyses know, kept
 // to values that cannot be poison except for a range at a cut, and a window
 // that only proves with them.
 import { afterEach, beforeEach, describe, expect, test } from "bun:test";
@@ -19,9 +19,9 @@ import {
   passedOn,
   union,
   violated,
-} from "../simple/facts.ts";
-import { DEFAULT_LIMITS } from "../simple/limits.ts";
-import { stepWindows } from "../simple/windows.ts";
+} from "../revive/facts.ts";
+import { DEFAULT_LIMITS } from "../revive/limits.ts";
+import { stepWindows } from "../revive/windows.ts";
 import { toolchain } from "./toolchain-under-test.ts";
 
 const llops = new Llops(toolchain.path("llops"));

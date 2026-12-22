@@ -83,7 +83,7 @@ export function resultsView(goalsSelected: () => void) {
             ? `Searching · ${current.activity}`
             : "No undef · poison supported";
           if (previous.kind !== "running") {
-            output.textContent = "Running alive-simple…";
+            output.textContent = "Running revive…";
             show("result");
           }
           break;

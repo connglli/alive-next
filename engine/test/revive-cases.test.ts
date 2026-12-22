@@ -1,8 +1,8 @@
-// Tests which comparisons the simple searcher splits a goal by cases on.
+// Tests which comparisons revive splits a goal by cases on.
 import { describe, expect, test } from "bun:test";
 import { Llops } from "../core/drivers/llops.ts";
 import { unswitch } from "../examples/unswitch.ts";
-import { caseOn, tested } from "../simple/cases.ts";
+import { caseOn, tested } from "../revive/cases.ts";
 import { toolchain } from "./toolchain-under-test.ts";
 
 const llops = new Llops(toolchain.path("llops"));

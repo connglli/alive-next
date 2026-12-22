@@ -10,7 +10,7 @@ One fact, one home. A second copy is how the two drift apart.
 * [docs/implementation.md](./implementation.md) holds the physical architecture and execution details: the TypeScript/C++ language split; toolchain layout and external checkers (alive-tv, llubi); state on disk under `sessions/<id>/` and `trajectory.jsonl`; the certificate package format and replay algorithm in `kernel/check.py`; the visualizer; configuration precedence; and build targets in Makefile.
 * [docs/semantics.md](./semantics.md) holds where alive2, llubi and LLVM's own semantics disagree, and what alive-next does at each.
 * [docs/llops.md](./llops.md) holds the contract for the native C++ LLVM binary: the JSON-over-stdin/stdout protocol, exit codes, the program shape, value reference syntax (`%slot`, `%name`, `#index`), and every subcommand.
-* [docs/simple.md](./simple.md) holds the simple searcher, the proof writer without a model: how it steps, cuts, and gives up.
+* [docs/revive.md](./revive.md) holds revive, the proof writer without a model: how it steps, cuts, and gives up.
 * [docs/agent.md](./agent.md) holds the Pi agent wiring and runtime: custom tool registration and name prefixes (`run_`, `goal_`, `tx_`, `tree_`), sandbox confinement, execution model, session lifecycle, budget enforcement, system prompt, and provider or model configuration.
 * [docs/faq.md](./faq.md) holds short answers to common questions, each linking to the documents that own its facts.
 * [config.example.jsonc](../config.example.jsonc) holds the template for machine-local settings: toolchain locations, timeouts, and solver options.

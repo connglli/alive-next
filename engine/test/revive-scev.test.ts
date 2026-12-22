@@ -1,7 +1,7 @@
 // Tests turning ScalarEvolution's expressions back into instructions.
 import { describe, expect, test } from "bun:test";
 import type { Scev } from "../core/drivers/llops.ts";
-import { build } from "../simple/scev.ts";
+import { build } from "../revive/scev.ts";
 
 const i32 = (value: string): Scev => ({
   op: value.startsWith("%") ? "value" : "const",

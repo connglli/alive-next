@@ -82,7 +82,7 @@ async function generate() {
 
   // Bundle dependencies first, then embed their relative URLs in the page code.
   const manifest = await asset("assets/checkers", "json", JSON.stringify(checkers));
-  const [search, tool] = await Promise.all([bundle("alive-simple.worker"), bundle("tool.worker")]);
+  const [search, tool] = await Promise.all([bundle("revive.worker"), bundle("tool.worker")]);
   const syntaxBytes = await readFile(join(web, "node_modules/highlight.js/styles/github.min.css"));
   const syntax = await asset("syntax", "css", syntaxBytes);
   const themeBytes = await readFile(join(root, "scripts/visualize_theme.css"));

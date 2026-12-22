@@ -1,10 +1,10 @@
-// A standalone command interface around the unchanged alive-simple searcher.
+// A standalone command interface around the unchanged revive searcher.
 import { AliveTv } from "../../engine/core/drivers/alive2.ts";
 import { Llops } from "../../engine/core/drivers/llops.ts";
 import { Llrwt } from "../../engine/core/drivers/llrwt.ts";
 import { Session } from "../../engine/core/session.ts";
-import { DEFAULT_LIMITS } from "../../engine/simple/limits.ts";
-import { search } from "../../engine/simple/search.ts";
+import { DEFAULT_LIMITS } from "../../engine/revive/limits.ts";
+import { search } from "../../engine/revive/search.ts";
 import { CHECK_MS, INPUT_BYTES, INPUT_LABEL, validateBudget } from "./limits.ts";
 import { observeAppends, observeWrites } from "./platform/fs.ts";
 import { spawnWith } from "./platform/process.ts";

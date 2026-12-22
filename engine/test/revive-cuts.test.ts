@@ -29,15 +29,15 @@ import {
   cutLoop,
   joinFirst,
   returnFacts,
-} from "../simple/cuts.ts";
-import { strengthenCut } from "../simple/facts.ts";
-import { fill } from "../simple/fill.ts";
-import { DEFAULT_LIMITS } from "../simple/limits.ts";
-import { copyShared, strengthenLoop } from "../simple/loops.ts";
-import { peel } from "../simple/peel.ts";
-import { regions } from "../simple/regions.ts";
-import { bodies } from "../simple/windows.ts";
-import { JOINED, SLOTTED } from "./simple-pairs.ts";
+} from "../revive/cuts.ts";
+import { strengthenCut } from "../revive/facts.ts";
+import { fill } from "../revive/fill.ts";
+import { DEFAULT_LIMITS } from "../revive/limits.ts";
+import { copyShared, strengthenLoop } from "../revive/loops.ts";
+import { peel } from "../revive/peel.ts";
+import { regions } from "../revive/regions.ts";
+import { bodies } from "../revive/windows.ts";
+import { JOINED, SLOTTED } from "./revive-pairs.ts";
 import { toolchain } from "./toolchain-under-test.ts";
 
 const llops = new Llops(toolchain.path("llops"));

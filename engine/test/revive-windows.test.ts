@@ -12,11 +12,11 @@ import type { Llrwt } from "../core/drivers/llrwt.ts";
 import { Session } from "../core/session.ts";
 import type { Interpreter } from "../core/state/counterexamples.ts";
 import { type Checker, timeoutsFrom } from "../core/state/steps.ts";
-import { stepCalls } from "../simple/calls.ts";
-import { DEFAULT_LIMITS } from "../simple/limits.ts";
-import { regions } from "../simple/regions.ts";
-import { bodies, stepWindows } from "../simple/windows.ts";
-import { PAPER, pairs } from "./simple-pairs.ts";
+import { stepCalls } from "../revive/calls.ts";
+import { DEFAULT_LIMITS } from "../revive/limits.ts";
+import { regions } from "../revive/regions.ts";
+import { bodies, stepWindows } from "../revive/windows.ts";
+import { PAPER, pairs } from "./revive-pairs.ts";
 import { toolchain } from "./toolchain-under-test.ts";
 
 const llops = new Llops(toolchain.path("llops"));

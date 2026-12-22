@@ -10,7 +10,7 @@ import type { Llrwt } from "../core/drivers/llrwt.ts";
 import { Llubi } from "../core/drivers/llubi.ts";
 import { Session } from "../core/session.ts";
 import { nestedinvariant } from "../examples/nestedinvariant.ts";
-import { unbrokenByRuns, visitsOf } from "../simple/runs.ts";
+import { unbrokenByRuns, visitsOf } from "../revive/runs.ts";
 import { toolchain } from "./toolchain-under-test.ts";
 
 const llops = new Llops(toolchain.path("llops"));

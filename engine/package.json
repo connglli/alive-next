@@ -19,6 +19,6 @@
     "examples": "bun run examples/main.ts",
     "cert": "bun run cert/main.ts",
     "agent": "bun run agent/main.ts",
-    "simple": "bun run simple/main.ts"
+    "revive": "bun run revive/main.ts"
   }
 }

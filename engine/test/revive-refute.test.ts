@@ -1,6 +1,6 @@
 // Tests reading alive2's counterexamples as inputs to the original programs.
 import { describe, expect, test } from "bun:test";
-import { inputsOf } from "../simple/refute.ts";
+import { inputsOf } from "../revive/refute.ts";
 
 describe("inputs", () => {
   test("each has its type, and its bits or that it is poison", () => {

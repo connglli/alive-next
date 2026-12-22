@@ -1,6 +1,6 @@
-// Running the simple searcher by hand. It writes the same session directory the
-// agent and the examples write: the trajectory, the store, and the certificate
-// when the run earns one. Each switch turns one of the search's moves off.
+// Running revive by hand. It writes the same session directory the agent and
+// the examples write: the trajectory, the store, and the certificate when the
+// run earns one. Each switch turns one of the search's moves off.
 import { join } from "node:path";
 import { readArgs, readCount, readPair, tryOrExit } from "../core/args.ts";
 import { loadConfig, repoRoot } from "../core/config.ts";
@@ -9,7 +9,7 @@ import { timeoutsFrom } from "../core/state/steps.ts";
 import { DEFAULT_LIMITS, type Limits } from "./limits.ts";
 import { search } from "./search.ts";
 
-const USAGE = `usage: bun run simple [options] <src.ll> <tgt.ll> [<directory>]
+const USAGE = `usage: bun run revive [options] <src.ll> <tgt.ll> [<directory>]
 
       --seconds <n>       end the whole run after n seconds, an hour by default
       --cuts <n>          at least n cuts for the root and each step goal, 16 by default
@@ -31,7 +31,7 @@ if (flags.help) {
   process.exit(0);
 }
 const { src, tgt, where } = readPair(flags.rest);
-const dir = where ?? join(repoRoot(), "sessions", `simple-${stamp()}`);
+const dir = where ?? join(repoRoot(), "sessions", `revive-${stamp()}`);
 // A check may last the whole run, so that alive2 can ask about the root beside the search.
 const timeouts = { ...timeoutsFrom(loadConfig().timeouts), checkCapMs: flags.limits.ms };
 const { session, llops } = await startRun({ src, tgt, dir, timeouts });
@@ -59,7 +59,7 @@ interface Flags {
   rest: string[];
 }
 
-/** The simple searcher's command line. */
+/** revive's command line. */
 function parseArgs(args: string[]): Flags {
   const flags: Flags = { limits: { ...DEFAULT_LIMITS }, rest: [] };
   flags.rest = readArgs(args, (arg, value) => {

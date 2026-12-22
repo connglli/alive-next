@@ -1,6 +1,6 @@
 # Web interface
 
-Check LLVM IR refinement with alive-simple in the browser. Edit source and target functions on the left, then inspect the result, individual checks and goal tree on the right. The interface uses Compiler Explorer's two-pane layout and the project's visualizer styling.
+Check LLVM IR refinement with revive in the browser. Edit source and target functions on the left, then inspect the result, individual checks and goal tree on the right. The interface uses Compiler Explorer's two-pane layout and the project's visualizer styling.
 
 The website is published at https://connglli.github.io/alive-next/. Verification runs in your browser; the host serves static files.
 

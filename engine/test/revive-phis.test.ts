@@ -12,9 +12,9 @@ import type { Llrwt } from "../core/drivers/llrwt.ts";
 import { Llubi } from "../core/drivers/llubi.ts";
 import { Session } from "../core/session.ts";
 import { type Checker, timeoutsFrom } from "../core/state/steps.ts";
-import { cutLoop } from "../simple/cuts.ts";
-import { DEFAULT_LIMITS } from "../simple/limits.ts";
-import { search } from "../simple/search.ts";
+import { cutLoop } from "../revive/cuts.ts";
+import { DEFAULT_LIMITS } from "../revive/limits.ts";
+import { search } from "../revive/search.ts";
 import { toolchain } from "./toolchain-under-test.ts";
 
 const llops = new Llops(toolchain.path("llops"));

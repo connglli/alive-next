@@ -1,4 +1,4 @@
-// The simple searcher, as one loop over an agenda of goals. A goal's moves are
+// revive, as one loop over an agenda of goals. A goal's moves are
 // made in a fixed order (the src's lifetime markers and the tgt's attributes
 // its body keeps dropped, the
 // optimizer's stages on the root, a stage that its windows leave interposed as a
